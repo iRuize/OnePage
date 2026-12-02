@@ -42,3 +42,6 @@ backend/data/
 ### 前端依赖与构建产物 ###
 node_modules/
 frontend/dist/
+
+### WorkBuddy 项目数据 ###
+.workbuddy/
